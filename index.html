@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rihla Korea | Premium Muslim Travel Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Pacifico&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Header / Navbar  -->
+    <header id="header">
+      <div class="container">
+        <div class="navbar">
+          <a href="#home" class="logo">
+            <img
+              src="public/logos/rihla_logo.png"
+              alt=""
+              class="logo-image"
+              aria-hidden="true"
+            />
+            <span class="logo-text">
+              <span class="logo-name">Rihla</span>
+              <span class="logo-country">Korea</span>
+            </span>
+          </a>
+
+          <nav id="primary-navigation" aria-label="Main navigation">
+            <a href="#home" class="active" data-i18n="home">Home</a>
+            <div class="nav-dropdown">
+              <button
+                type="button"
+                class="dropdown-trigger"
+                aria-haspopup="true"
+                aria-expanded="false"
+                aria-controls="destinations-menu"
+              >
+                <span data-i18n="destinations">Destinations</span>
+                <i
+                  class="fa-solid fa-chevron-down nav-chevron"
+                  aria-hidden="true"
+                ></i>
+              </button>
+              <div
+                class="dropdown-menu"
+                id="destinations-menu"
+                aria-label="Destinations"
+              >
+                <a href="#explore" data-i18n="allDestinations">All Destinations</a>
+                <a href="#destination-seoul" data-i18n="seoul">Seoul</a>
+                <a href="#destination-busan" data-i18n="busan">Busan</a>
+                <a href="#destination-jeju" data-i18n="jeju">Jeju Island</a>
+                <a href="#destination-gyeongju" data-i18n="gyeongju">Gyeongju</a>
+              </div>
+            </div>
+            <div class="nav-dropdown">
+              <button
+                type="button"
+                class="dropdown-trigger"
+                aria-haspopup="true"
+                aria-expanded="false"
+                aria-controls="muslim-essentials-menu"
+              >
+                <span data-i18n="muslimEssentials">Muslim Essentials</span>
+                <i
+                  class="fa-solid fa-chevron-down nav-chevron"
+                  aria-hidden="true"
+                ></i>
+              </button>
+              <div
+                class="dropdown-menu"
+                id="muslim-essentials-menu"
+                aria-label="Muslim Essentials"
+              >
+                <a href="#" data-i18n="hotels">Hotels</a>
+                <a href="#" data-i18n="halalFood">Halal Food</a>
+                <a href="#" data-i18n="prayer">Prayer</a>
+                <a href="#" data-i18n="muslimMap">Muslim Travel Map</a>
+              </div>
+            </div>
+            <a href="#experiences" data-i18n="travelGuides">Travel Guides</a>
+            <a href="#experiences" data-i18n="community">Community</a>
+            <a href="#testimonials" data-i18n="about">About</a>
+            <a href="#contact" data-i18n="contact">Contact</a>
+          </nav>
+
+          <div class="header-right">
+            <div class="language-selector">
+              <button
+                type="button"
+                class="language-switch"
+                aria-label="Change language (English)"
+                aria-haspopup="true"
+                aria-expanded="false"
+                aria-controls="language-menu"
+              >
+                <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                <span class="current-language">EN</span>
+                <i
+                  class="fa-solid fa-chevron-down language-chevron"
+                  aria-hidden="true"
+                ></i>
+              </button>
+              <div class="language-menu" id="language-menu" role="menu" aria-label="Choose language">
+                <button type="button" role="menuitem" data-language="en">English</button>
+                <button type="button" role="menuitem" data-language="id">Bahasa Indonesia</button>
+                <button type="button" role="menuitem" data-language="ko">한국어</button>
+              </div>
+            </div>
+            <button type="button" class="search-icon" aria-label="Search">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </button>
+            <a href="#contact" class="book-now">
+              <span data-i18n="planTrip">Plan Your Trip</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <button
+              type="button"
+              class="menu-toggle"
+              aria-label="Open navigation menu"
+              aria-controls="primary-navigation"
+              aria-expanded="false"
+            >
+              <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section  -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-container">
+          <!-- Left Content  -->
+          <div class="hero-content">
+            <h1 class="hero-title" data-i18n="travel">Travel</h1>
+            <h2 class="hero-subtitle" data-i18n="TheWorldWithUs">The World With Us</h2>
+            <a href="#" class="btn" data-i18n="startJourney">Start Your Journey</a>
+          </div>
+
+          <!-- Right Content - Cards -->
+          <div class="cards-container">
+            <div class="card active" data-index="0">
+              <div class="card-content">
+                <h3 class="card-title" data-i18n="hotel">Hotel</h3>
+                <div class="card-location">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <span>Grand Hyatt Seoul, Seoul</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card card-2" data-index="1">
+              <div class="card-content">
+                <h3 class="card-title" data-i18n="halalFood">Halal Food</h3>
+                <div class="card-location">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <span>Kampungku Restaurant, Jung District</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card card-3" data-index="2">
+              <div class="card-content">
+                <h3 class="card-title" data-i18n="prayer">Prayer</h3>
+                <div class="card-location">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <span>Seoul Central Mosque, Yongsan District</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- slider-controls -->
+        <div class="slider-controls">
+          <div class="slider-arrows">
+            <div class="arrow prev-arrow">
+              <i class="fa-solid fa-chevron-left"></i>
+            </div>
+            <div class="arrow next-arrow">
+              <i class="fa-solid fa-chevron-right"></i>
+            </div>
+          </div>
+
+          <div class="pagination-dots">
+            <div class="dot active" data-index="0"></div>
+            <div class="dot" data-index="1"></div>
+            <div class="dot" data-index="2"></div>
+          </div>
+          <div class="page-number">01</div>
+        </div>
+      </div>
+
+      <div class="booking-section">
+        <div class="container">
+          <form
+            class="booking-bar"
+            id="booking-form"
+            aria-label="Plan your Korean journey"
+          >
+            <div class="booking-intro">
+              <i class="fa-solid fa-plane-departure" aria-hidden="true"></i>
+              <div>
+                <h2 data-i18n="planKoreanJourney">Plan Your Korean Journey</h2>
+                <p data-i18n="findUnforgettableTrip">Find your next unforgettable trip</p>
+              </div>
+            </div>
+
+            <div class="booking-field">
+              <label for="booking-destination">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span data-i18n="destination">Destination</span>
+              </label>
+              <select id="booking-destination" name="destination" required>
+                <option value="destination-seoul" data-i18n="seoul">Seoul</option>
+                <option value="destination-busan" data-i18n="busan">Busan</option>
+                <option value="destination-jeju" data-i18n="jeju">Jeju Island</option>
+                <option value="destination-gyeongju" data-i18n="gyeongju">Gyeongju</option>
+              </select>
+            </div>
+
+            <div class="booking-field">
+              <label for="booking-date">
+                <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                <span data-i18n="bookingDate">Booking date</span>
+              </label>
+              <input id="booking-date" name="date" type="date" required />
+            </div>
+
+            <div class="booking-field">
+              <label for="booking-travelers">
+                <i class="fa-solid fa-user-group" aria-hidden="true"></i>
+                <span data-i18n="travelers">Travelers</span>
+              </label>
+              <select id="booking-travelers" name="travelers">
+                <option value="1" data-i18n="1Person">1 Person</option>
+                <option value="2" selected data-i18n="2People">2 People</option>
+                <option value="3" data-i18n="3People">3 People</option>
+                <option value="4" data-i18n="4People">4 People</option>
+                <option value="5" data-i18n="5People">5 People</option>
+                <option value="6" data-i18n="6People">6 People</option>
+                <option value="7" data-i18n="7People">7 People</option>
+                <option value="8" data-i18n="8People">8 People</option>
+              </select>
+            </div>
+
+            <button class="booking-submit" type="submit" data-i18n="booknow">
+              Book Now
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </button>
+            <p
+              class="booking-feedback"
+              id="booking-feedback"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Destination Section  -->
+    <section class="section explore" id="explore">
+      <div class="container">
+        <div class="section-title">
+          <h2 data-i18n="exploreDestinations">Explore Destinations</h2>
+          <p data-i18n="discoverourmost">
+            Discover our most sought-after destinations, each offering unique
+            experiences and breathtaking views.
+          </p>
+        </div>
+
+        <div class="destinations-grid">
+          <div
+            class="destination-card"
+            id="destination-seoul"
+            style="
+              background-image: url(public/images/Accomodations/explore_seoul.png);
+            "
+          >
+            <div class="destination-content">
+              <h3 data-i18n="seoulDestination">Seoul Special City, Seoul</h3>
+              <p data-i18n="seoulDescription">The Heart of Korean Culture</p>
+            </div>
+          </div>
+
+          <div
+            class="destination-card"
+            id="destination-busan"
+            style="
+              background-image: url(public/images/Accomodations/explore_busan.png);
+            "
+          >
+            <div class="destination-content">
+              <h3 data-i18n="busanDestination">Busan Metropolitan City, Busan</h3>
+              <p data-i18n="busanDescription">Where the City Meets the Ocean</p>
+            </div>
+          </div>
+
+          <div
+            class="destination-card"
+            id="destination-jeju"
+            style="
+              background-image: url(public/images/Accomodations/explore_jeju.png);
+            "
+          >
+            <div class="destination-content">
+              <h3 data-i18n="jejuDestination">Jeju Special Self-Governing Province, Jeju Island</h3>
+              <p data-i18n="jejuDescription">Discover Nature's Paradise</p>
+            </div>
+          </div>
+
+          <div
+            class="destination-card"
+            id="destination-gyeongju"
+            style="
+              background-image: url(public/images/Accomodations/explore_gyeongju.png);
+            "
+          >
+            <div class="destination-content">
+              <h3 data-i18n="gyeongjuDestination">Gyeongsangbuk-do, Gyeongju</h3>
+              <p data-i18n="gyeongjuDescription">A Journey Through Ancient Korea</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="muslim-essentials" id="muslim-essentials">
+      <div class="essentials-grid">
+        <!-- HOTEL COLUMN -->
+        <article class="essentials-column hotel-column">
+          <div class="section-heading">
+            <span class="eyebrow" data-i18n="featuredHotelsSeoul">Featured Hotels in Seoul</span>
+            <h2 data-i18n="stayInComfort">Stay in Comfort</h2>
+            <p data-i18n="topRatedHotels">Top rated hotels for your journey in Seoul.</p>
+          </div>
+
+          <div class="featured-card">
+            <a href="" class="featured-image">
+              <img
+                src="public/images/Accomodations/hotels/hotel_lotte_seoul.png"
+                alt="Hotel bedroom in Seoul"
+                loading="lazy"
+              />
+            </a>
+
+            <div class="featured-info">
+              <div class="rating">
+                <span>★</span>
+                <strong>4.8</strong>
+                <small>(2.5k reviews)</small>
+              </div>
+
+              <div class="card-title-row">
+                <h3>Lotte Hotel Seoul</h3>
+                <a
+                  href="pages/hotel-detail.html"
+                  class="arrow-link"
+                  aria-label="View hotel details"
+                  >→</a
+                >
+              </div>
+
+              <p class="price" data-i18n="fromPriceHotel">From ₩320,000 / night</p>
+            </div>
+          </div>
+
+          <a href="pages/accommodation.html" class="view-more" data-i18n="viewMoreHotels">
+            View More Hotels <span>→</span>
+          </a>
+        </article>
+
+        <!-- HALAL FOOD COLUMN -->
+        <article class="essentials-column food-column">
+          <div class="section-heading">
+            <span class="eyebrow" data-i18n="halalFoodDiscovery">Halal Food Discovery</span>
+            <h2 data-i18n="tasteWithConfidence">Taste with Confidence</h2>
+            <p data-i18n="recommendedHalalRestaurants">Recommended halal restaurants across Korea.</p>
+          </div>
+
+          <div class="featured-card">
+            <a href="pages/halal-food.html" class="featured-image">
+              <img
+                src="public/images/Accomodations/halal_foods/myondong_halal_food.png"
+                alt="Korean food served at a restaurant"
+                loading="lazy"
+              />
+            </a>
+
+            <div class="featured-info">
+              <div class="rating">
+                <span>★</span>
+                <strong>4.7</strong>
+                <small>(1.2k reviews)</small>
+              </div>
+
+              <div class="card-title-row">
+                <h3>Myeongdong Halal Restaurant</h3>
+                <a
+                  href="pages/restaurant-detail.html"
+                  class="arrow-link"
+                  aria-label="View restaurant details"
+                  >→</a
+                >
+              </div>
+
+              <p class="price" data-i18n="fromPriceHalalFood">From ₩12,000 / person</p>
+            </div>
+          </div>
+
+          <a href="pages/halal-food.html" class="view-more" data-i18n="viewMoreRestaurants">
+            View More Restaurants <span>→</span>
+          </a>
+        </article>
+
+        <!-- PRAYER TIMES COLUMN -->
+        <article class="prayer-panel">
+          <div class="prayer-overlay">
+            <div class="prayer-header">
+              <div>
+                <h2 data-i18n="prayerTimesToday">Prayer Times Today</h2>
+
+                <p class="prayer-location" data-i18n="prayerLocation">
+                  <span>⌖</span> Seoul, South Korea
+                </p>
+                <p class="prayer-live-clock">
+                  <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                  <time
+                    id="seoul-live-clock"
+                    aria-label="Current local time in Seoul, South Korea"
+                    >--:--:--</time
+                  >
+                  <span data-i18n="prayerTimezone">KST (UTC+9)</span>
+                </p>
+              </div>
+
+              <a href="pages/prayer-times.html" class="prayer-details" data-i18n="seeDetails">
+                See Details →
+              </a>
+            </div>
+
+            <div class="prayer-list">
+              <div class="prayer-item" data-prayer="Fajr">
+                <span class="prayer-icon">☼</span>
+                <span class="prayer-name" data-i18n="prayerFajr">Fajr</span>
+                <strong>04:45</strong>
+              </div>
+
+              <div class="prayer-item" data-prayer="Dhuhr">
+                <span class="prayer-icon">◉</span>
+                <span class="prayer-name" data-i18n="prayerDhuhr">Dhuhr</span>
+                <strong>12:15</strong>
+              </div>
+
+              <div class="prayer-item" data-prayer="Asr">
+                <span class="prayer-icon">♧</span>
+                <span class="prayer-name" data-i18n="prayerAsr">Asr</span>
+                <strong>15:30</strong>
+              </div>
+
+              <div class="prayer-item" data-prayer="Maghrib">
+                <span class="prayer-icon">☾</span>
+                <span class="prayer-name" data-i18n="prayerMaghrib">Maghrib</span>
+                <strong>17:45</strong>
+              </div>
+
+              <div class="prayer-item" data-prayer="Isha">
+                <span class="prayer-icon">✧</span>
+                <span class="prayer-name" data-i18n="prayerIsha">Isha</span>
+                <strong>19:05</strong>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section
+      class="community-newsletter"
+      aria-label="Travel guides and newsletter"
+    >
+      <div class="community-newsletter-grid">
+        <article class="community-promo guide-promo">
+          <div class="community-promo-copy">
+            <span class="community-eyebrow" data-i18n="MuslimTravelGuide">Muslim Travel Guide</span>
+            <h2 data-i18n="travelKoreaWithConfidence">Travel Korea with Confidence</h2>
+            <p data-i18n="practicalTipsGuides">
+              Get practical tips, guides, and insights for a smooth journey.
+            </p>
+            <a href="#muslim-essentials" class="community-link" data-i18n="readOurGuide">
+              Read Our Guide
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <img
+            src="public/images/travel_guide_main_home.png"
+            alt="Traditional Korean houses in Seoul"
+            loading="lazy"
+          />
+        </article>
+
+        <article class="community-promo experiences-promo">
+          <div class="community-promo-copy">
+            <span class="community-eyebrow" data-i18n="CommunityExperiences">Community Experiences</span>
+            <h2 data-i18n="realExperiencesSharedJourneys">Real Experiences, Shared Journeys</h2>
+            <p data-i18n="joinOurCommunity">Join our global Muslim travelers community in Korea.</p>
+            <a href="#experiences" class="community-link" data-i18n="joinCommunity">
+              Join Community
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <img
+            src="public/images/community_main_home.png"
+            alt="Colorful Korean hillside neighborhood in Busan"
+            loading="lazy"
+          />
+        </article>
+
+        <aside class="newsletter-panel" id="newsletter">
+          <i
+            class="fa-regular fa-envelope newsletter-icon"
+            aria-hidden="true"
+          ></i>
+          <h2 data-i18n="subscribeToNewsletter">Subscribe to Our Newsletter</h2>
+          <p data-i18n="latestTravelTips">
+            Get the latest travel tips, halal updates,<br />and exclusive
+            offers.
+          </p>
+          <form class="newsletter-form" id="newsletter-form">
+            <label class="visually-hidden" for="newsletter-email"
+              data-i18n="yourEmailAddress"
+            ></label>
+            <input
+              id="newsletter-email"
+              name="email"
+              type="email"
+              placeholder="Your Email Address"
+              data-i18n-placeholder="yourEmailAddress"
+              autocomplete="email"
+              required
+            />
+            <button type="submit" data-i18n="subscribe">Subscribe</button>
+          </form>
+          <p
+            class="newsletter-feedback"
+            id="newsletter-feedback"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section cta" id="contact">
+      <div class="container">
+        <div class="cta-content">
+          <h2 data-i18n="readyForNextJourney">Ready for Your Next Journey?</h2>
+          <p data-i18n="letUsCraftYourPerfectTravelExperience">
+            Let us craft your perfect travel experience. Contact our travel
+            experts today to start planning your unforgettable adventure.
+          </p>
+          <a href="#" class="btn" data-i18n="planYourTrip">Plan Your Trip</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer  -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-info">
+            <div class="logo footer-logo">
+              <img
+                src="public/logos/rihla_logo.png"
+                alt=""
+                class="logo-image"
+                aria-hidden="true"
+              />
+              <span class="logo-text">
+                <span class="logo-name">Rihla</span>
+                <span class="logo-country">Korea</span>
+              </span>
+            </div>
+            <p data-i18n="footerDescription">
+              A Muslim travel platform to explore South Korea with confidence.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4 data-i18n="quickLinks">Quick Links</h4>
+              <a href="#home" class="active"  data-i18n="home">Home</a>
+              <a href="#" data-i18n="destinations">Destinations</a>
+              <a href="#" data-i18n="muslimEssentials">Muslim Essentials</a>
+              <a href="#" data-i18n="travelGuides">Travel Guide</a>
+              <a href="#" data-i18n="community">Community</a>
+            </div>
+
+            <div class="footer-column">
+              <h4 data-i18n="support">Support</h4>
+              <a href="#" class="active"  data-i18n="faq">FAQ</a>
+              <a href="#" data-i18n="contact">Contact</a>
+              <a href="#" data-i18n="privacyPolicy">Privacy Policy</a>
+              <a href="#" data-i18n="termsOfService">Term of service</a>
+              <a href="#" data-i18n="sitemap">Sitemap</a>
+            </div>
+
+            <div class="footer-column">
+              <h4 data-i18n="stayConnected">Stay Connected</h4>
+              <a href="">info@rihlakorea.com</a>
+              <a href="tel:+1 (123) 456-7890">+1 (123) 456-7890</a>
+              <div
+                class="social-icons"
+                style="margin-top: 1rem; display: flex; gap: 1rem"
+              >
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p data-i18n="Allrightsreserved">© 2026 Rihla Korea. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="home.js" defer></script>
+    <script src="script.js"></script>
+  </body>
+</html>
