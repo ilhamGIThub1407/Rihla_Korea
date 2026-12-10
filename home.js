@@ -22,8 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const prayerItems = document.querySelectorAll(".prayer-item");
 
-  // DEMO DATA
-  // Ganti dengan data API jadwal salat aktual nantinya.
+  
   const prayerSchedule = [
     { name: "Fajr", time: "04:45" },
     { name: "Dhuhr", time: "12:15" },
